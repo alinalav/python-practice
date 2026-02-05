@@ -1,2 +1,2 @@
-# python-practice
-Python practice and class work
+# intro-python
+Python class work
